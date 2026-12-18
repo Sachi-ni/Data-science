@@ -31,3 +31,6 @@ print("theta=",theta)
 
 y_hat = np.dot(X, theta)
 plot(x,y,y_hat)
+
+MSE = np.mean((y-y_hat)**2)
+print("MSE:",MSE) 
